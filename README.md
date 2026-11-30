@@ -40,11 +40,12 @@ judges nothing itself: what checks a commit is the way it got into the lock,
 one of the three below.
 
 The same DB can be rebuilt anywhere from a lock at any commit of this
-repository, as long as every source's commit is still in its dotgit. The
-dotgit that `repository` names moves with every extract and keeps its
-history, so the `commit` is what pins the data; once that history has been
-truncated past a commit, the build stops with an error naming it instead of
-building something else:
+repository, as long as every source's commit is still on its `branch` in its
+dotgit. The dotgit that `repository` names moves with every extract and
+keeps its history, so the `commit` is what pins the data. Once the branch no
+longer reaches a commit (its history was truncated past it, or the branch
+was rewound), the build stops with an error naming it instead of building
+something else:
 
 ```sh
 vuls db build db-nightly.lock.json --dbpath ./vuls.db
