@@ -34,9 +34,10 @@ and the others from `nightly`. A dotgit may also carry `"hold": true`, next
 to its commit: it tells the guard to leave that commit where it is (see
 below). The build does not read it.
 
-In `db-nightly.lock.json` every source is a dotgit with a commit.
-`db-nightly.yml` builds no other lock, so that nothing gets into the DB
-without passing the guard or an approve.
+In `db-nightly.lock.json` every source is a dotgit with a commit, and
+`db-nightly.yml` builds no other lock. It builds what the lock says and
+judges nothing itself: what checks a commit is the way it got into the lock,
+one of the three below.
 
 The same DB can be rebuilt anywhere from a lock at any commit of this
 repository, as long as every source's commit is still in its dotgit. The
@@ -52,27 +53,39 @@ vuls db build db-nightly.lock.json --dbpath ./vuls.db
 ## Who changes a lock
 
 - **The per-source guard** in vuls-data-db, after each extract: when the
-  source's change passes the diff guard, it moves that source's `commit` to
-  the extracted head. It changes nothing else, and it leaves a held source
-  alone. For now it runs after extracts of the `nightly` branch only, so a
-  source on another branch is moved only by `approve.yml`.
-- **`approve.yml`** in vuls-data-db, run by hand: sets a source's `commit`
-  (e.g. after a guard failed on a change judged correct, or to roll a source
-  back). Run with `hold`, it also writes `"hold": true`, so that the guard
-  does not move the source forward again at its next extract; a later run
-  without `hold` removes it.
+  source's change passes, it moves that source's `commit` to the extracted
+  head. Passing means that the source builds at the new commit and that the
+  diff guard accepts the change from the old one. Sources that
+  `db-guard.json` marks `"diff": false` (no detection data: KEV lists,
+  exploits, CWE and the like) are built but not diffed, so for them a moved
+  commit says only that the new data builds. The guard changes nothing else,
+  and it leaves a held source alone. For now it runs after extracts of the
+  `nightly` branch only, so a source on another branch is moved only by
+  `approve.yml`.
+- **`approve.yml`** in vuls-data-db, run by hand: moves a source's `commit`
+  `from` the commit it is at `to` another (e.g. after a guard failed on a
+  change judged correct, or to roll a source back). Both are given, and it
+  writes only while the source is still at `from`. Run with `hold`, it also
+  writes `"hold": true`, so that the guard does not move the source forward
+  again at its next extract. Every run sets the hold as asked, so a run
+  without `hold` releases it. To hold or release a source where it is, give
+  its current commit as both `from` and `to`.
 - **Pull requests here**: adding or removing a source, reordering, or
   changing a source's `repository` or `branch`. A source added here also
   needs an entry in `db-guard.json` in vuls-data-db. Review a new or changed
   `repository` closely: the build pulls whatever dotgit it names and checks
   it out (its `.git/config` applies), and nothing but such a pull request
   can change it, since the guard and `approve.yml` set only `commit` and
-  `hold`.
-  Check the file before opening the PR by building a db of the added source
-  alone (the lock is validated before anything is pulled):
+  `hold`. A commit set here is built without the guard or `approve.yml`
+  having seen it, so the review of the pull request is its only check.
+  Check the file before opening the PR. Build a db of the added source
+  alone (the lock is validated before anything is pulled), and, since that
+  looks at one source only, check that no name or repository is used twice:
+  the build refuses the whole lock if one is.
 
   ```sh
   jq '.sources |= map(select(.name == "<name>"))' db-nightly.lock.json | vuls db build - --dbpath ./check.db
+  jq -e '([.sources[].name] | length == (unique | length)) and ([.sources[].dotgit.repository] | length == (unique | length))' db-nightly.lock.json
   ```
 
 Every commit records who or which run moved what. This repository has no
