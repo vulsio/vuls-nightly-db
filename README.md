@@ -59,14 +59,22 @@ vuls db build db-nightly.lock.json --dbpath ./vuls.db
   diff guard accepts the change from the old one. Sources that
   `db-guard.json` marks `"diff": false` (no detection data: KEV lists,
   exploits, CWE and the like) are built but not diffed, so for them a moved
-  commit says only that the new data builds. The guard changes nothing else,
-  and it leaves a held source alone. For now it runs after extracts of the
-  `nightly` branch only, so a source on another branch is moved only by
-  `approve.yml`.
+  commit says only that the new data builds. The guard judges only a head
+  that descends from the lock's commit: when that commit is gone from the
+  branch (truncated away) or the branch was rewound, the guard fails, for
+  any source, and the commit is set by hand with `approve.yml`. The guard
+  changes nothing else, and it leaves a held source alone. For now it runs
+  after extracts of the `nightly` branch only, so a source on another branch
+  is moved only by `approve.yml`.
 - **`approve.yml`** in vuls-data-db, run by hand: moves a source's `commit`
   `from` the commit it is at `to` another (e.g. after a guard failed on a
   change judged correct, or to roll a source back). Both are given, and it
-  writes only while the source is still at `from`. Run with `hold`, it also
+  writes only while the source is still at `from`; `from` is only compared
+  with the lock, so it may be a commit the dotgit no longer has. Of `to` it
+  checks that it is a commit on the source's branch, and no more: it does
+  not build or diff the source before writing, and then starts the DB
+  build. The judgment is the operator's, and a commit that `vuls db build`
+  cannot add stops the build for every source. Run with `hold`, it also
   writes `"hold": true`, so that the guard does not move the source forward
   again at its next extract. Every run sets the hold as asked, so a run
   without `hold` releases it. To hold or release a source where it is, give
