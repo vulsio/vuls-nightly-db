@@ -132,7 +132,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-fortinet-csaf",
         "branch": "nightly",
-        "commit": "64336e1eb4bb6e4f9b39b83ae3ce9e4c5b0e09c7"
+        "commit": "442102e7724e5de0a135b534d6c26d113262be7e"
       }
     },
     {
