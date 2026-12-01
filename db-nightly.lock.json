@@ -15,7 +15,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-alpine-secdb",
         "branch": "nightly",
-        "commit": "0707a0e1cc8f02389501d148e11cb7759868b717"
+        "commit": "97a36d1febedfd2ca8206e9ac6453c1507e0ccca"
       }
     },
     {
@@ -51,7 +51,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-cisco-json",
         "branch": "nightly",
-        "commit": "352ae208660de21c9ba188ddba3c0b1ef66abe06"
+        "commit": "d7b2fc40332862481f29400a448fccf58b461e57"
       }
     },
     {
@@ -60,7 +60,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-debian-security-tracker-salsa",
         "branch": "nightly",
-        "commit": "466cfa782e462b4ec7bd475968a78ad817e5f8f1"
+        "commit": "9b111685e12fd2d9c80cdd516e77efe427196280"
       }
     },
     {
@@ -69,7 +69,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-enisa-euvd-list",
         "branch": "nightly",
-        "commit": "33f3a785670138b169d6b031403ea92dfce33d92"
+        "commit": "ffb9f16e4dc3dc2cf5c9fb5ed38de2e6f279af52"
       }
     },
     {
@@ -96,7 +96,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-exploit-github",
         "branch": "nightly",
-        "commit": "7cde01dba56136ecf4164f2a4a785d6e557f3dc7"
+        "commit": "c79e414e0c08413a47bf488e3e93ae31a3cc2cdf"
       }
     },
     {
@@ -114,7 +114,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-exploit-trickest",
         "branch": "nightly",
-        "commit": "0bc005847482bccff8441cadffd8f36c4b31a7e5"
+        "commit": "18e9c7d7332d860bdf67f42cb5462dd697c368b8"
       }
     },
     {
@@ -123,7 +123,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-fedora-api",
         "branch": "nightly",
-        "commit": "0d4580b58a55a9f0cb605922604b3bb129337904"
+        "commit": "8fa442b999a9cf673373c0a564e1aca4a0b8aaab"
       }
     },
     {
@@ -150,7 +150,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-jvn-feed-rss",
         "branch": "nightly",
-        "commit": "4f983a3e83fa4c4a019f0ee409dec2f6f3150675"
+        "commit": "b80f8bad9fddd1e6b0794426401d80a779d19a09"
       }
     },
     {
@@ -186,7 +186,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-microsoft-servicing",
         "branch": "nightly",
-        "commit": "78489a23994225743841fd82e94fb7b4080af322"
+        "commit": "0624bfefbae4984af7f3ff37fd87a56295dc57c5"
       }
     },
     {
@@ -222,7 +222,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-mitre-cve-v5",
         "branch": "nightly",
-        "commit": "70689c45d619fa4386dfb7faa8dc797149c25373"
+        "commit": "16cbea4afc0d56a8a011f7f5f4c27034e12df7dd"
       }
     },
     {
@@ -249,7 +249,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-nuclei-repository",
         "branch": "nightly",
-        "commit": "00484e841ff5874cd385b66765d65c59ee4217ac"
+        "commit": "abaf6f14817fb843f137cfe71e1609e4e311a571"
       }
     },
     {
@@ -258,7 +258,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-nvd-feed-cve-v2",
         "branch": "nightly",
-        "commit": "05e654425233be62b4c4efe3f11530dffe0151e5"
+        "commit": "90231749ed7d39b6a3b9591bc7063aa23ee36ed9"
       }
     },
     {
@@ -267,7 +267,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-oracle-linux",
         "branch": "nightly",
-        "commit": "2ca2d920a9fe1f4d28a1b37ca6f69606e73e898c"
+        "commit": "4d1d2c7ad53d22ae3b071910887664fbe19fbc55"
       }
     },
     {
@@ -285,7 +285,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-redhat-cve",
         "branch": "nightly",
-        "commit": "a41b2ac1e52c0e8d5899c52f8eb43e1d48933145"
+        "commit": "9697ea4a19406876d77c2ad3bd69eb9765d3935e"
       }
     },
     {
@@ -294,7 +294,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-redhat-vex-v1-rhel",
         "branch": "nightly",
-        "commit": "11e6442e7e8aa24c3f3b0b7bcacd0ec8ef69ab1c"
+        "commit": "b3782c2e27002943985e533fe9d947c38cee764c"
       }
     },
     {
@@ -303,7 +303,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-rocky-errata",
         "branch": "nightly",
-        "commit": "d3bfb8565e54664bf085437321fc6ce7be21b13c"
+        "commit": "953ff12d5b1af7ca25d8cd60847d55664f647f9a"
       }
     },
     {
@@ -321,7 +321,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-ubuntu-cve-tracker",
         "branch": "nightly",
-        "commit": "edc698131ba62b2f39f74ec4d080b6ee13b396bc"
+        "commit": "7667edd8c53a26fc55a396570320f2ff1fdf377b"
       }
     },
     {
@@ -330,7 +330,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-vulncheck-kev",
         "branch": "nightly",
-        "commit": "53e2d224770325a1bf62ee74ed865e388ddb281b"
+        "commit": "f5baebb3d5128b6514f496d020810c8eb237f045"
       }
     },
     {
@@ -339,7 +339,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-vulncheck-nist-nvd2",
         "branch": "nightly",
-        "commit": "4e64674cbe0f95215ce5712d79138412d8ce9655"
+        "commit": "612423e922a41d43b7e62dce0e8315b015cbd2e9"
       }
     }
   ]
