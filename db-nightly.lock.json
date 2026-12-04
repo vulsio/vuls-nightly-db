@@ -321,7 +321,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-ubuntu-cve-tracker",
         "branch": "nightly",
-        "commit": "53be8c2f7faa715ac1cb662ca665c56825831210"
+        "commit": "2cb59451fa6c1304e8caba0c647d9ac512dbdc7e"
       }
     },
     {
