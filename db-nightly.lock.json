@@ -141,7 +141,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-fortinet-cvrf",
         "branch": "nightly",
-        "commit": "2a6c347ea1cb9eb7d5e21673cd22ea2f3442b470"
+        "commit": "c431e6b1173de6b19fe5e644016c9f8ae3a3077c"
       }
     },
     {
