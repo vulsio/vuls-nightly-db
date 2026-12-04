@@ -11,7 +11,11 @@ commit on that branch the DB is built from.
 
 | Lock | DB | Built by |
 | --- | --- | --- |
-| `db-nightly.lock.json` | `:nightly` | `db-nightly.yml` in [vulsio/vuls-data-db](https://github.com/vulsio/vuls-data-db) |
+| `db-0.lock.json` | `:0` and `:latest` | `db-main.yml` in [vulsio/vuls-data-db](https://github.com/vulsio/vuls-data-db) |
+| `db-nightly.lock.json` | `:nightly` | `db-nightly.yml` in vulsio/vuls-data-db |
+
+A lock is named after its DB: `0` is the schema version the main DB is
+published under, so a DB of a new schema gets a lock of its own.
 
 ```json
 {
@@ -29,13 +33,14 @@ commit on that branch the DB is built from.
 }
 ```
 
-Each source names its own `branch`, so one DB can take a source from `main`
-and the others from `nightly`. A dotgit may also carry `"hold": true`, next
+Each source names its own `branch`: `db-0.lock.json` reads `main` and
+`db-nightly.lock.json` reads `nightly`, and one DB can take a source from
+the other branch for a while. A dotgit may also carry `"hold": true`, next
 to its commit: it tells the guard to leave that commit where it is (see
 below). The build does not read it.
 
-In `db-nightly.lock.json` every source is a dotgit with a commit, and
-`db-nightly.yml` builds no other lock. It builds what the lock says and
+In both locks every source is a dotgit with a commit, and each workflow
+builds its own lock only. It builds what the lock says and
 judges nothing itself: what checks a commit is the way it got into the lock,
 one of the three below.
 
@@ -48,7 +53,7 @@ was rewound), the build stops with an error naming it instead of building
 something else:
 
 ```sh
-vuls db build db-nightly.lock.json --dbpath ./vuls.db
+vuls db build db-0.lock.json --dbpath ./vuls.db
 ```
 
 ## Who changes a lock
@@ -63,9 +68,9 @@ vuls db build db-nightly.lock.json --dbpath ./vuls.db
   that descends from the lock's commit: when that commit is gone from the
   branch (truncated away) or the branch was rewound, the guard fails, for
   any source, and the commit is set by hand with `approve.yml`. The guard
-  changes nothing else, and it leaves a held source alone. For now it runs
-  after extracts of the `nightly` branch only, so a source on another branch
-  is moved only by `approve.yml`.
+  changes nothing else, and it leaves a held source alone. It runs after the
+  extracts of both branches, and the extract of a branch judges the sources
+  of every lock that name that branch.
 - **`approve.yml`** in vuls-data-db, run by hand: moves a source's `commit`
   `from` the commit it is at `to` another (e.g. after a guard failed on a
   change judged correct, or to roll a source back). Both are given, and it
@@ -93,8 +98,8 @@ vuls db build db-nightly.lock.json --dbpath ./vuls.db
   the build refuses the whole lock if one is.
 
   ```sh
-  jq '.sources |= map(select(.name == "<name>"))' db-nightly.lock.json | vuls db build - --dbpath ./check.db
-  jq -e '([.sources[].name] | length == (unique | length)) and ([.sources[].dotgit.repository] | length == (unique | length))' db-nightly.lock.json
+  jq '.sources |= map(select(.name == "<name>"))' db-<db>.lock.json | vuls db build - --dbpath ./check.db
+  jq -e '([.sources[].name] | length == (unique | length)) and ([.sources[].dotgit.repository] | length == (unique | length))' db-<db>.lock.json
   ```
 
 Every commit records who or which run moved what. This repository has no

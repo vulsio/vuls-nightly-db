@@ -1,0 +1,337 @@
+{
+  "sources": [
+    {
+      "name": "alma-errata",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-alma-errata",
+        "branch": "main",
+        "commit": "e45222b2ab2dd92d2ffc4dcbc1a7f39c182a82c3"
+      }
+    },
+    {
+      "name": "alpine-secdb",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-alpine-secdb",
+        "branch": "main",
+        "commit": "2703af1ce567245c9d920f402ac0bf66b7a2c563"
+      }
+    },
+    {
+      "name": "amazon",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-amazon",
+        "branch": "main",
+        "commit": "90d2a67d3cb253a90f3e0f2916cae0aaaa3e3bbf"
+      }
+    },
+    {
+      "name": "cisa-kev",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-cisa-kev",
+        "branch": "main",
+        "commit": "5e4b6ec460af73fb7a8a7807554701890e9327e3"
+      }
+    },
+    {
+      "name": "cisco-json",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-cisco-json",
+        "branch": "main",
+        "commit": "9fe1300260be9fd7af018643ae5e29b8ccc043c4"
+      }
+    },
+    {
+      "name": "debian-security-tracker-salsa",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-debian-security-tracker-salsa",
+        "branch": "main",
+        "commit": "395b02aa559b779a388e4e8f27707409dd7b6e1b"
+      }
+    },
+    {
+      "name": "enisa-euvd-list",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-enisa-euvd-list",
+        "branch": "main",
+        "commit": "130e335b2d32c7c87dbf919ab6c133a37b074a69"
+      }
+    },
+    {
+      "name": "enisa-kev",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-enisa-kev",
+        "branch": "main",
+        "commit": "02dc336eb23d9f78f59961169daa1ebbccd8aef2"
+      }
+    },
+    {
+      "name": "exploit-exploitdb",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-exploit-exploitdb",
+        "branch": "main",
+        "commit": "5628aae8817e01c7f884f373bdc3a7ef93a7468f"
+      }
+    },
+    {
+      "name": "exploit-github",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-exploit-github",
+        "branch": "main",
+        "commit": "ebfcf71b9db2fc4d432e22231901ad4f96b54e63"
+      }
+    },
+    {
+      "name": "exploit-inthewild",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-exploit-inthewild",
+        "branch": "main",
+        "commit": "bfa7c8e697670a04e394461f071dd8c2bcc8d7c4"
+      }
+    },
+    {
+      "name": "exploit-trickest",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-exploit-trickest",
+        "branch": "main",
+        "commit": "af3418d8b4bd55bcb015a7223e21eb78249f7ad5"
+      }
+    },
+    {
+      "name": "fedora-api",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-fedora-api",
+        "branch": "main",
+        "commit": "761817e90d09f393de88f94faa1f67e1849d11bf"
+      }
+    },
+    {
+      "name": "fortinet-csaf",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-fortinet-csaf",
+        "branch": "main",
+        "commit": "359d689059b32aa5b2da0f4b04d0f65590d4d193"
+      }
+    },
+    {
+      "name": "fortinet-cvrf",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-fortinet-cvrf",
+        "branch": "main",
+        "commit": "e5f586b0924897ec6e31b8a9ae0c92ddcac8ac64"
+      }
+    },
+    {
+      "name": "jvn-feed-rss",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-jvn-feed-rss",
+        "branch": "main",
+        "commit": "2b08e308c34111ab1a4a180dcabcc3fd23083149"
+      }
+    },
+    {
+      "name": "microsoft-bulletin",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-microsoft-bulletin",
+        "branch": "main",
+        "commit": "f9aa5f07559603077ef7d31a6f023340d40c7be4"
+      }
+    },
+    {
+      "name": "microsoft-cvrf",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-microsoft-cvrf",
+        "branch": "main",
+        "commit": "88fbc091a2876a851dfb8230e8a9700544264b1a"
+      }
+    },
+    {
+      "name": "microsoft-msuc",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-microsoft-msuc",
+        "branch": "main",
+        "commit": "5787f2c5d4cbcb461036f1330bb0e3bfd9967ba6"
+      }
+    },
+    {
+      "name": "microsoft-servicing",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-microsoft-servicing",
+        "branch": "main",
+        "commit": "6c203ad7f929c94d7a9191762ff72f954ad047a0"
+      }
+    },
+    {
+      "name": "microsoft-wsusscn2",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-microsoft-wsusscn2",
+        "branch": "main",
+        "commit": "544628e91fc7f80e3d737f1ad05f1cbd8c3a8ab9"
+      }
+    },
+    {
+      "name": "mitre-attack",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-mitre-attack",
+        "branch": "main",
+        "commit": "a4cec0ceb562371054c4f25a8addb007622ddc25"
+      }
+    },
+    {
+      "name": "mitre-capec",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-mitre-capec",
+        "branch": "main",
+        "commit": "bb1053299c5fe5fe63c5a5c3211f3dc3f9da5aae"
+      }
+    },
+    {
+      "name": "mitre-cve-v5",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-mitre-cve-v5",
+        "branch": "main",
+        "commit": "e3c96880e362d53487885e8519e914516a30985b"
+      }
+    },
+    {
+      "name": "mitre-cwe",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-mitre-cwe",
+        "branch": "main",
+        "commit": "1519c277b9a4d468f41fb629db94d45c2959445d"
+      }
+    },
+    {
+      "name": "msf",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-msf",
+        "branch": "main",
+        "commit": "ce7484b00e04279571d397674dde43134dd4dde1"
+      }
+    },
+    {
+      "name": "nuclei-repository",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-nuclei-repository",
+        "branch": "main",
+        "commit": "e2a67ad88aefddabbd6b202ba6fe61e0132796a1"
+      }
+    },
+    {
+      "name": "nvd-feed-cve-v2",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-nvd-feed-cve-v2",
+        "branch": "main",
+        "commit": "d14a007d9d3de983357360101e2e4bd6326eab09"
+      }
+    },
+    {
+      "name": "oracle-linux",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-oracle-linux",
+        "branch": "main",
+        "commit": "cabb64294a1d0f392f9995f7a0b800b6176ce51f"
+      }
+    },
+    {
+      "name": "paloalto-json",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-paloalto-json",
+        "branch": "main",
+        "commit": "59c86fef3de41a51a77c0909e786ad4931036b81"
+      }
+    },
+    {
+      "name": "redhat-cve",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-redhat-cve",
+        "branch": "main",
+        "commit": "18b65462e76013b43951cf246c0d0d00e83705de"
+      }
+    },
+    {
+      "name": "redhat-vex-v1-rhel",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-redhat-vex-v1-rhel",
+        "branch": "main",
+        "commit": "9374d253a31d44478819fd05415f0be97857f531"
+      }
+    },
+    {
+      "name": "rocky-errata",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-rocky-errata",
+        "branch": "main",
+        "commit": "de312b95f9faf639c0eaa81ac5a0c605b7761e51"
+      }
+    },
+    {
+      "name": "suse-oval",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-suse-oval",
+        "branch": "main",
+        "commit": "8eb96253b4bf1f8e03917030953ece5e4b4fc210"
+      }
+    },
+    {
+      "name": "ubuntu-cve-tracker",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-ubuntu-cve-tracker",
+        "branch": "main",
+        "commit": "da2868a9f7a6f6780845f96b1c9f5dfa44ba163b"
+      }
+    },
+    {
+      "name": "vulncheck-kev",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-vulncheck-kev",
+        "branch": "main",
+        "commit": "92c3481aba74dd327568240117027557f491a03f"
+      }
+    },
+    {
+      "name": "vulncheck-nist-nvd2",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-vulncheck-nist-nvd2",
+        "branch": "main",
+        "commit": "bcfedb58eb2545cd610159552b0677b5eaeecbff"
+      }
+    }
+  ]
+}
