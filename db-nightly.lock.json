@@ -348,7 +348,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-vulncheck-nist-nvd2",
         "branch": "nightly",
-        "commit": "cd2d061787d510610ad5e98f9b4352146a1ad908"
+        "commit": "4374d4d1dd2ddeb255d5735ae04ab02955d4264c"
       }
     }
   ]
