@@ -231,7 +231,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-mitre-cve-v5",
         "branch": "nightly",
-        "commit": "985e7d13b66a3b3e4cea730b9305206c10e46e57"
+        "commit": "22528a81c8323d3666962655c2cee96e03b43227"
       }
     },
     {
