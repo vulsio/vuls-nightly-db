@@ -177,7 +177,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-microsoft-servicing",
         "branch": "main",
-        "commit": "d33d27ab74ba7eaea0f63680cc402c99c4455649"
+        "commit": "639e9de43ff0dec964f9209683de5aecaa6bb879"
       }
     },
     {
