@@ -204,7 +204,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-microsoft-wsusscn2",
         "branch": "nightly",
-        "commit": "b5d75f439b3fe0299edb0f589e403b547816ab58"
+        "commit": "e1bacf838ce786839f69f7376e77552e46b9fb2e"
       }
     },
     {
