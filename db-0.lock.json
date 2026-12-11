@@ -60,7 +60,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-enisa-euvd-list",
         "branch": "main",
-        "commit": "d6fd6a7494616eb3625adb9a227694329502f1e9"
+        "commit": "d392f590c6c226752bcbb28cca0ba93adb20056e"
       }
     },
     {
