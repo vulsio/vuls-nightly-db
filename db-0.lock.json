@@ -172,6 +172,15 @@
       }
     },
     {
+      "name": "microsoft-office-c2r",
+      "type": "dotgit",
+      "dotgit": {
+        "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-microsoft-office-c2r",
+        "branch": "main",
+        "commit": "b28d178e1959dfa09699bda07fb818839be1c75e"
+      }
+    },
+    {
       "name": "microsoft-servicing",
       "type": "dotgit",
       "dotgit": {
