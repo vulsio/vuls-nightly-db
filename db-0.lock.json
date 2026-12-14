@@ -6,7 +6,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-alma-errata",
         "branch": "main",
-        "commit": "04ae2dd058846939554ba4987d210925f8b85cf3"
+        "commit": "f39053e09163b8f4f2e7fa1808ed820c5aee743d"
       }
     },
     {
