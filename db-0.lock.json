@@ -267,7 +267,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-paloalto-json",
         "branch": "main",
-        "commit": "0c95d4f81566c28b6860e424bb42eb81f577a5e0"
+        "commit": "425048dd7f4de5a0fa757273b45987d4a81bfceb"
       }
     },
     {
