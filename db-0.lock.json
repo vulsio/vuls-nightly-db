@@ -159,7 +159,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-microsoft-cvrf",
         "branch": "main",
-        "commit": "5397e366588930aa4391d8df3413372f8592e3fe"
+        "commit": "cd7ddff0cfb378a4612fd0a09e4b979cc8a87057"
       }
     },
     {
