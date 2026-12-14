@@ -249,7 +249,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-msf",
         "branch": "nightly",
-        "commit": "7362cada0f58e84843a9144734809fdf810d8df5"
+        "commit": "8369109af307b20301261fe91d90b707cc278ad9"
       }
     },
     {
