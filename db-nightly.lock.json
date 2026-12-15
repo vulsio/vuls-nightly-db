@@ -222,7 +222,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-mitre-capec",
         "branch": "nightly",
-        "commit": "cb78e3d69c5948d4de700988b2f740ce784979e6"
+        "commit": "89e1008ef71efe6140e239cf57da5959e47d95f3"
       }
     },
     {
