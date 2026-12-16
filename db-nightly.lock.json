@@ -114,7 +114,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-exploit-trickest",
         "branch": "nightly",
-        "commit": "8fe69e85c8025f36e78e0384d83c4285e33e130d"
+        "commit": "81f82d8e55c6795f830c19822d1472f6e1549a71"
       }
     },
     {
