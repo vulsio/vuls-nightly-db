@@ -15,7 +15,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-alpine-secdb",
         "branch": "main",
-        "commit": "2bf0192ab648ceb1898f102717ba9127189884b7"
+        "commit": "bd2edac86782f84aea7651e3fde83ac0159c5aed"
       }
     },
     {
