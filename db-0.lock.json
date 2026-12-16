@@ -24,7 +24,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-amazon",
         "branch": "main",
-        "commit": "69cc92a06e0949a3863160b0993e72d6fc33f529"
+        "commit": "dc0496dfeaba90b7610a631a443eb91c36315171"
       }
     },
     {
