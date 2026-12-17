@@ -141,7 +141,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-jvn-feed-rss",
         "branch": "main",
-        "commit": "bc55ab3b2a74f90b474b7506627768231f8594e4"
+        "commit": "f5cb5ff4ed108ce3751047394fae41583f421315"
       }
     },
     {
