@@ -303,7 +303,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-redhat-vex-v1-rhel",
         "branch": "nightly",
-        "commit": "c04afe5ec4f40d3a03ab131c3e236a2f8826729e"
+        "commit": "8d194454205deb0362b2fe08347616ea2ef5508e"
       }
     },
     {
