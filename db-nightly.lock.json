@@ -186,7 +186,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-microsoft-office-c2r",
         "branch": "nightly",
-        "commit": "0fed1fc1561e4c687afc1ca3af38513b677f5c9d"
+        "commit": "d0bcab925aa8267a9b3ae3250c9d87e1538e4a84"
       }
     },
     {
