@@ -159,7 +159,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-microsoft-bulletin",
         "branch": "nightly",
-        "commit": "dd792ca8218139eadc8f87fb62a29d7dc794d972"
+        "commit": "5050e81279889a99e1ad38ef28d9d891d4257fa7"
       }
     },
     {
