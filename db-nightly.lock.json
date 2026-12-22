@@ -105,7 +105,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-exploit-inthewild",
         "branch": "nightly",
-        "commit": "f5fc73e447d9b938f356a0e3ae78b679653d9553"
+        "commit": "78ae4b8234b1f1574ea73e047fa58056ed5fe1cf"
       }
     },
     {
