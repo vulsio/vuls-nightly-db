@@ -276,7 +276,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-oracle-linux",
         "branch": "nightly",
-        "commit": "276b6314ef24bcc36539e54519051cdf90429aff"
+        "commit": "429805b04212f59f435786f4c60519c87153ac3b"
       }
     },
     {
