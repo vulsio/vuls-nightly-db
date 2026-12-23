@@ -213,7 +213,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-mitre-attack",
         "branch": "nightly",
-        "commit": "45430c4ce4bf42cd203ab5e3ab6346ae1e090a6c"
+        "commit": "6c08d625ea9766f5f07ccb20e2ba98bc3b06311e"
       }
     },
     {
