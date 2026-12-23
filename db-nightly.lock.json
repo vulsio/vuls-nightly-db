@@ -240,7 +240,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-mitre-cwe",
         "branch": "nightly",
-        "commit": "bbd0857f793e89552254466a18d1d7e4b9d94d9c"
+        "commit": "a11beb6df04f2fc230d9b219620632e8cc43f56a"
       }
     },
     {
