@@ -123,7 +123,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-fedora-api",
         "branch": "nightly",
-        "commit": "b611655f4fdfb1482119816b7e06cdb4f5e44b14"
+        "commit": "02ea9f02ebd31c141b4c2e39f5b27026c5edd682"
       }
     },
     {
