@@ -78,7 +78,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-enisa-kev",
         "branch": "nightly",
-        "commit": "f05f5734554f70494a0156ed7081c46acba1d4c0"
+        "commit": "5bb2c885a5924c3788ce6dab2f5d028aa9416964"
       }
     },
     {
