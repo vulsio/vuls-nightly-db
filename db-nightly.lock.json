@@ -33,7 +33,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-apple-security-releases",
         "branch": "nightly",
-        "commit": "7bc6a7da4640c60ee7cc1a0729d96212f8b91948"
+        "commit": "c063038d78e99aee6d66f530757806327d352e3e"
       }
     },
     {
