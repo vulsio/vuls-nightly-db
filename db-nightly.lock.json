@@ -294,7 +294,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-redhat-cve",
         "branch": "nightly",
-        "commit": "b0a95f0ea1988a882da9315a2bb43c609f5ec59d"
+        "commit": "8a8c1e7196eb1cccdf514ee89c3d79c20ca9e33a"
       }
     },
     {
