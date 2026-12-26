@@ -321,7 +321,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-suse-oval",
         "branch": "nightly",
-        "commit": "bd8ce652a87e375ce846f478dd0c8ffd2a3346fa"
+        "commit": "2bf9dd8b3d8be4f8e33e7b44bf4757df262bd0c0"
       }
     },
     {
