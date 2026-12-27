@@ -60,7 +60,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-debian-security-tracker-salsa",
         "branch": "nightly",
-        "commit": "db2d97578854bd080f9b6ddd4c4df1030f548de3"
+        "commit": "08432504a9ab5263213c240009c972d08f8ce5be"
       }
     },
     {
