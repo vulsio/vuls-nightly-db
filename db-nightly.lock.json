@@ -312,7 +312,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-rocky-errata",
         "branch": "nightly",
-        "commit": "3d5fb764a2ab6cc37c582b0c5225949a3ffaca7c"
+        "commit": "2befbb3b2ecfacf706367259848598ed54129947"
       }
     },
     {
