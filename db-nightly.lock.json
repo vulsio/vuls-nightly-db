@@ -339,7 +339,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-vulncheck-kev",
         "branch": "nightly",
-        "commit": "350849905231981776b4d09dd20442aacab60095"
+        "commit": "5417ca01450ccd6051b955e16fc87eff0827fdec"
       }
     },
     {
