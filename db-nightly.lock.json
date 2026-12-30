@@ -177,7 +177,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-microsoft-msuc",
         "branch": "nightly",
-        "commit": "24ade8b76ede7c4373d14a0d9a1f9a062c6dbf85"
+        "commit": "27f99b2413143efe279408dbd7edb7559b1f096e"
       }
     },
     {
