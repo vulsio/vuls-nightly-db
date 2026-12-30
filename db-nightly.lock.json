@@ -42,7 +42,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-cisa-kev",
         "branch": "nightly",
-        "commit": "0862eed47d3bbc15e95008342797966d49393e59"
+        "commit": "fb6b76ab4d04c1bc0fcde5d584dfc0a7656eef2b"
       }
     },
     {
