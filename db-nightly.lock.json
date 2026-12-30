@@ -96,7 +96,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-exploit-github",
         "branch": "nightly",
-        "commit": "fcb8cca9a78fa94e80acb925b1660b8bd705700f"
+        "commit": "dfb7a7b2f62e0cf9e6dbe0be7109139b37c17361"
       }
     },
     {
