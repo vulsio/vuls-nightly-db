@@ -42,7 +42,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-cisco-json",
         "branch": "main",
-        "commit": "14de2fa625aa2fb16331c5b7569a9c72d537b407"
+        "commit": "ac07e3b09ae97dfe549a5e916c7a0715ad0c66a1"
       }
     },
     {
