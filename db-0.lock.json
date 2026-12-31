@@ -249,7 +249,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-nuclei-repository",
         "branch": "main",
-        "commit": "d364369f028d46911e93f3d47651313e88315cb8"
+        "commit": "5503b25804cc9c9a006db9175c08ec871db24481"
       }
     },
     {
