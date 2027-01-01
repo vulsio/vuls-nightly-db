@@ -294,7 +294,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-redhat-vex-v1-rhel",
         "branch": "main",
-        "commit": "fd41ddb6887289f0cf5bc584fbd9156e125bf0c7"
+        "commit": "ef9b8f9ba1c07d962244473577a0e55b25a48cff"
       }
     },
     {
