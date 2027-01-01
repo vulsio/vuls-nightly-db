@@ -267,7 +267,7 @@
       "dotgit": {
         "repository": "ghcr.io/vulsio/vuls-data-db:vuls-data-extracted-nvd-feed-cve-v2",
         "branch": "nightly",
-        "commit": "51b4106adf9a70ce32cd1f7823ef90f6a19f4beb"
+        "commit": "768ca89747b12d112e485dd1ba8a88322509af4a"
       }
     },
     {
